@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --color-graphite: #4a362a;
+  --color-graphite-dark: #34251c;
+  --color-champagne: #e7dfd1;
+  --color-gold: #a9754b;
+  --color-gold-dark: #8a5d39;
+  --color-white: #ffffff;
+  --color-cream: #f8f5ef;
+  --color-ink: #2e2216;
+}
+
+@theme inline {
+  --color-graphite: var(--color-graphite);
+  --color-graphite-dark: var(--color-graphite-dark);
+  --color-champagne: var(--color-champagne);
+  --color-gold: var(--color-gold);
+  --color-gold-dark: var(--color-gold-dark);
+  --color-cream: var(--color-cream);
+  --color-ink: var(--color-ink);
+
+  --font-serif: var(--font-cormorant), "Times New Roman", serif;
+  --font-sans: var(--font-manrope), "Helvetica Neue", Arial, sans-serif;
+
+  --radius-btn: 14px;
+
+  --animate-fade-up: fade-up 0.7s ease-out forwards;
+  --animate-fade-in: fade-in 0.9s ease-out forwards;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-white);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+/* Elegant, subtle focus ring for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
